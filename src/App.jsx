@@ -291,7 +291,7 @@ function App() {
 
   return (
     <div className="app-container" style={{ 
-      background: '#000',
+      background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
       width: '100vw',
       height: '100vh',
       position: 'fixed',
@@ -318,7 +318,7 @@ function App() {
           top: 0,
           left: 0,
           zIndex: 0,
-          backgroundColor: '#000',
+          backgroundColor: 'transparent',
           minWidth: '100%',
           minHeight: '100%'
         }}
@@ -341,7 +341,7 @@ function App() {
           left: 0,
           width: '100%',
           height: '100%',
-          background: '#000',
+          background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
           zIndex: -1
         }}></div>
       )}
